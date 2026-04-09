@@ -1,0 +1,1 @@
+cmd_/home/admin/lkmpg/sysfs/hello-sysfs.ko := ld -r  -m elf_x86_64 -z noexecstack   --build-id=sha1  -T scripts/module.lds -o /home/admin/lkmpg/sysfs/hello-sysfs.ko /home/admin/lkmpg/sysfs/hello-sysfs.o /home/admin/lkmpg/sysfs/hello-sysfs.mod.o;  true

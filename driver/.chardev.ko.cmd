@@ -1,0 +1,1 @@
+cmd_/home/admin/lkmpg/driver/chardev.ko := ld -r  -m elf_x86_64 -z noexecstack   --build-id=sha1  -T scripts/module.lds -o /home/admin/lkmpg/driver/chardev.ko /home/admin/lkmpg/driver/chardev.o /home/admin/lkmpg/driver/chardev.mod.o;  true
