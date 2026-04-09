@@ -1,1 +1,0 @@
-cmd_/home/admin/lkmpg/procfile/procfs1.ko := ld -r  -m elf_x86_64 -z noexecstack   --build-id=sha1  -T scripts/module.lds -o /home/admin/lkmpg/procfile/procfs1.ko /home/admin/lkmpg/procfile/procfs1.o /home/admin/lkmpg/procfile/procfs1.mod.o;  true

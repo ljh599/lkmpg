@@ -1,1 +1,0 @@
-cmd_/home/admin/lkmpg/driver/ioctl.ko := ld -r  -m elf_x86_64 -z noexecstack   --build-id=sha1  -T scripts/module.lds -o /home/admin/lkmpg/driver/ioctl.ko /home/admin/lkmpg/driver/ioctl.o /home/admin/lkmpg/driver/ioctl.mod.o;  true

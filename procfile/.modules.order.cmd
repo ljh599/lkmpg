@@ -1,1 +1,0 @@
-cmd_/home/admin/lkmpg/procfile/modules.order := {   echo /home/admin/lkmpg/procfile/procfs1.ko;   echo /home/admin/lkmpg/procfile/procfs2.ko;   echo /home/admin/lkmpg/procfile/procfs3.ko;   echo /home/admin/lkmpg/procfile/procfs4.ko; :; } | awk '!x[$$0]++' - > /home/admin/lkmpg/procfile/modules.order
